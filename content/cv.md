@@ -7,6 +7,7 @@
 
 ## Positions / Employment
 
+- **Platnick Remote Sensing & Science, LLC**: December 2026 – present
 - **NASA Goddard Space Flight Center (GSFC)**, Greenbelt MD, Physical Scientist: December 2002 – January 2026
 - **University of Maryland Baltimore County (UMBC)**, Catonsville MD, Research Associate Professor affiliated with Dept. of Physics: August 1996 – 2002
 - **National Research Council (NRC) Post-Doctoral Fellow**, USRA/NASA Ames Research Center, Moffett Field CA: October 1991 – March 1993

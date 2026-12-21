@@ -4,14 +4,19 @@ import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
-import { Menu, X } from "lucide-react";
+import { ExternalLink, Menu, X } from "lucide-react";
 
-const links = [
+const links: { href: string; label: string; external?: boolean }[] = [
   { href: "/", label: "About" },
   { href: "/cv", label: "CV" },
   { href: "/publications", label: "Publications" },
   { href: "/projects", label: "Projects" },
   { href: "/gallery", label: "Gallery" },
+  {
+    href: "https://platnickremotesensing.com/",
+    label: "Consulting (LLC)",
+    external: true,
+  },
 ];
 
 export default function Navbar() {
@@ -51,13 +56,19 @@ export default function Navbar() {
                 <Link
                   key={link.href}
                   href={link.href}
+                  {...(link.external
+                    ? { target: "_blank", rel: "noopener noreferrer" }
+                    : {})}
                   className={`px-3 py-2 text-sm rounded-md transition-colors ${
+                    link.external ? "inline-flex items-center gap-1 " : ""
+                  }${
                     active
                       ? "text-accent font-medium"
                       : "text-muted hover:text-foreground"
                   }`}
                 >
                   {link.label}
+                  {link.external && <ExternalLink size={12} aria-hidden />}
                 </Link>
               );
             })}
@@ -86,13 +97,19 @@ export default function Navbar() {
                   key={link.href}
                   href={link.href}
                   onClick={() => setOpen(false)}
+                  {...(link.external
+                    ? { target: "_blank", rel: "noopener noreferrer" }
+                    : {})}
                   className={`px-3 py-2 text-sm rounded-md transition-colors ${
+                    link.external ? "inline-flex items-center gap-1 " : ""
+                  }${
                     active
                       ? "text-accent font-medium bg-background"
                       : "text-muted hover:text-foreground"
                   }`}
                 >
                   {link.label}
+                  {link.external && <ExternalLink size={12} aria-hidden />}
                 </Link>
               );
             })}

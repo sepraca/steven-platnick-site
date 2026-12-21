@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, ChevronDown } from "lucide-react";
+import { ArrowRight, ChevronDown, ExternalLink } from "lucide-react";
 import { getProfile } from "@/lib/content";
 import ProfileLinksRow from "@/components/ProfileLinksRow";
 import BioParagraph from "@/components/BioParagraph";
@@ -109,6 +109,27 @@ export default function Home() {
             </Link>
           ))}
         </section>
+
+        <a
+          href="https://platnickremotesensing.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="group mt-4 block rounded-lg border border-border border-l-4 border-l-accent bg-surface p-5 transition-colors hover:border-accent"
+        >
+          <h2 className="font-serif text-lg font-semibold text-foreground flex items-center justify-between">
+            Platnick Remote Sensing &amp; Science, LLC
+            <ExternalLink
+              size={18}
+              className="text-muted group-hover:text-accent"
+              aria-hidden
+            />
+          </h2>
+          <p className="mt-2 text-sm text-muted">
+            Independent scientific consulting and research collaboration in
+            satellite remote sensing, cloud and aerosol physics, and
+            atmospheric radiative transfer.
+          </p>
+        </a>
       </div>
     </div>
   );
