@@ -12,7 +12,7 @@ id: pub-2
 year: 2026
 link: "https://essd.copernicus.org/preprints/essd-2025-802/"
 ---
-Yorks, J. E., E. P. Nowottnick, S. E. Platnick, K. G. Meyer, M. W. Mclinden, M. S. Kacenelenbogen, K. E. Christian, J. A. Finlon, N. Midzak, N. Roldán-Henao, M. J. McGill, E. K. Dolinar, C. N. Helms, R. Koopman, J. Von Bismarck, and M. P. Solé: The GSFC Lidar Observation and Validation Experiment (GLOVE) field campaign, ESSD, 18, 3833-3852, June 2026, https://essd.copernicus.org/preprints/essd-2025-802/.
+Yorks, J. E., E. P. Nowottnick, S. Platnick, K. G. Meyer, M. W. Mclinden, M. S. Kacenelenbogen, K. E. Christian, J. A. Finlon, N. Midzak, N. Roldán-Henao, M. J. McGill, E. K. Dolinar, C. N. Helms, R. Koopman, J. Von Bismarck, and M. P. Solé: The GSFC Lidar Observation and Validation Experiment (GLOVE) field campaign, ESSD, 18, 3833-3852, June 2026, https://essd.copernicus.org/preprints/essd-2025-802/.
 
 ===
 
@@ -80,7 +80,7 @@ Chen Y., J. Haywood, Y. Wang, F. Malavelle, G. Jordan, D. Partridge, J. Fieldsen
 id: pub-10
 link: "https://doi.org/10.1126/sciadv.abn7988"
 ---
-Yuan T., H. Song, R. Wood, C. Wang, L. Oreopoulos, S. E. Platnick, S. von Hippel, K. Meyer, S. Light, and E. Wilcox Global reduction in ship-tracks from sulfur regulations for shipping fuel Science Advances 8 (29): [10.1126/sciadv.abn7988]
+Yuan T., H. Song, R. Wood, C. Wang, L. Oreopoulos, S. Platnick, S. von Hippel, K. Meyer, S. Light, and E. Wilcox Global reduction in ship-tracks from sulfur regulations for shipping fuel Science Advances 8 (29): [10.1126/sciadv.abn7988]
 
 ===
 
@@ -98,7 +98,7 @@ id: pub-12
 year: 2021
 link: "https://doi.org/10.5194/acp-21-1507-2021"
 ---
-Redemann J., R. Wood, P. Zuidema, S. J. Doherty, B. Luna, S. E. LeBlanc, M. S. Diamond, Y. Shinozuka, I. Y. Chang, R. Ueyama, L. Pfister, J. Ryoo, A. N. Dobracki, A. M. da Silva, K. M. Longo, M. S. Kacenelenbogen, C. J. Flynn, K. Pistone, N. M. Knox, S. J. Piketh, J. M. Haywood, P. Formenti, M. Mallet, P. Stier, A. S. Ackerman, S. E. Bauer, A. M. Fridlind, G. R. Carmichael, P. E. Saide, G. A. Ferrada, S. G. Howell, S. Freitag, B. Cairns, B. N. Holben, K. D. Knobelspiesse, S. Tanelli, T. S. L'Ecuyer, A. M. Dzambo, O. O. Sy, G. M. McFarquhar, M. R. Poellot, S. Gupta, J. R. O'Brien, A. Nenes, M. E. Kacarab, J. P. Wong, J. D. Small-Griswold, K. L. Thornhill, D. Noone, J. R. Podolske, K. S. Schmidt, P. Pilewskie, H. Chen, S. P. Cochrane, A. J. Sedlacek, T. J. Lang, E. Stith, M. Segal-Rozenhaimer, R. A. Ferrare, S. P. Burton, C. A. Hostetler, D. J. Diner, S. E. Platnick, J. S. Myers, K. G. Meyer, D. A. Spangenberg, H. Maring, and L. Gao An overview of the ORACLES (ObseRvations of Aerosols above CLouds and their intEractionS) project: aerosol-cloud-radiation interactions in the Southeast Atlantic basin Atmospheric Chemistry and Physics [10.5194/acp-21-1507-2021]
+Redemann J., R. Wood, P. Zuidema, S. J. Doherty, B. Luna, S. E. LeBlanc, M. S. Diamond, Y. Shinozuka, I. Y. Chang, R. Ueyama, L. Pfister, J. Ryoo, A. N. Dobracki, A. M. da Silva, K. M. Longo, M. S. Kacenelenbogen, C. J. Flynn, K. Pistone, N. M. Knox, S. J. Piketh, J. M. Haywood, P. Formenti, M. Mallet, P. Stier, A. S. Ackerman, S. E. Bauer, A. M. Fridlind, G. R. Carmichael, P. E. Saide, G. A. Ferrada, S. G. Howell, S. Freitag, B. Cairns, B. N. Holben, K. D. Knobelspiesse, S. Tanelli, T. S. L'Ecuyer, A. M. Dzambo, O. O. Sy, G. M. McFarquhar, M. R. Poellot, S. Gupta, J. R. O'Brien, A. Nenes, M. E. Kacarab, J. P. Wong, J. D. Small-Griswold, K. L. Thornhill, D. Noone, J. R. Podolske, K. S. Schmidt, P. Pilewskie, H. Chen, S. P. Cochrane, A. J. Sedlacek, T. J. Lang, E. Stith, M. Segal-Rozenhaimer, R. A. Ferrare, S. P. Burton, C. A. Hostetler, D. J. Diner, S. Platnick, J. S. Myers, K. G. Meyer, D. A. Spangenberg, H. Maring, and L. Gao An overview of the ORACLES (ObseRvations of Aerosols above CLouds and their intEractionS) project: aerosol-cloud-radiation interactions in the Southeast Atlantic basin Atmospheric Chemistry and Physics [10.5194/acp-21-1507-2021]
 
 ===
 
@@ -185,7 +185,7 @@ id: pub-22
 year: 2019
 link: "https://doi.org/10.5194/acp-19-9595-2019"
 ---
-Peers F., P. Francis, C. Fox, S. J. Abel, K. Szpek, M. I. Cotterell, N. W. Davies, J. M. Langridge, K. G. Meyer, S. E. Platnick, and J. M. Haywood Observation of absorbing aerosols above clouds over the south-east Atlantic Ocean from the geostationary satellite SEVIRI – Part 1: Method description and sensitivity Atmospheric Chemistry and Physics 19 (14): 9595-9611 [10.5194/acp-19-9595-2019]
+Peers F., P. Francis, C. Fox, S. J. Abel, K. Szpek, M. I. Cotterell, N. W. Davies, J. M. Langridge, K. G. Meyer, S. Platnick, and J. M. Haywood Observation of absorbing aerosols above clouds over the south-east Atlantic Ocean from the geostationary satellite SEVIRI – Part 1: Method description and sensitivity Atmospheric Chemistry and Physics 19 (14): 9595-9611 [10.5194/acp-19-9595-2019]
 
 ===
 
@@ -218,7 +218,7 @@ Wang C., S. Platnick, T. Fauchez, K. Meyer, Z. Zhang, H. Iwabuchi, and B. H. Kah
 id: pub-26
 link: "https://doi.org/10.1029/2018jd028989"
 ---
-Spencer R. S., R. C. Levy, L. A. Remer, S. Mattoo, G. T. Arnold, D. L. Hlavka, K. G. Meyer, A. Marshak, E. M. Wilcox, and S. E. Platnick Exploring aerosols near clouds with high-spatial-resolution aircraft remote sensing during SEAC4RS Journal of Geophysical Research: Atmospheres [10.1029/2018jd028989]
+Spencer R. S., R. C. Levy, L. A. Remer, S. Mattoo, G. T. Arnold, D. L. Hlavka, K. G. Meyer, A. Marshak, E. M. Wilcox, and S. Platnick Exploring aerosols near clouds with high-spatial-resolution aircraft remote sensing during SEAC4RS Journal of Geophysical Research: Atmospheres [10.1029/2018jd028989]
 
 ===
 
@@ -276,7 +276,7 @@ Werner F., Z. Zhang, G. Wind, D. J. Miller, and S. Platnick Quantifying the Impa
 id: pub-33
 link: "https://doi.org/10.1029/2018gl077904"
 ---
-Yuan T., L. Oreopoulos, S. E. Platnick, and K. Meyer Observations of Local Positive Low Cloud Feedback Patterns and Their Role in Internal Variability and Climate Sensitivity Geophysical Research Letters 45 (9): 4438-4445 [10.1029/2018gl077904]
+Yuan T., L. Oreopoulos, S. Platnick, and K. Meyer Observations of Local Positive Low Cloud Feedback Patterns and Their Role in Internal Variability and Climate Sensitivity Geophysical Research Letters 45 (9): 4438-4445 [10.1029/2018gl077904]
 
 ===
 
@@ -351,7 +351,7 @@ Zhang Z., X. Dong, B. Xi, H. Song, P. Ma, S. J. Ghan, S. Platnick, and P. Minnis
 id: pub-42
 link: "https://doi.org/10.1063/1.4975504"
 ---
-Fauchez T. J., S. E. Platnick, O. Sourdeval, K. G. Meyer, C. Cornet, Z. Zhang, and F. Szczap Cirrus heterogeneity effects on cloud optical properties retrieved with an optimal estimation method from MODIS VIS to TIR channels AIP Conference Proceedings 1810 (1): [10.1063/1.4975504 ]
+Fauchez T. J., S. Platnick, O. Sourdeval, K. G. Meyer, C. Cornet, Z. Zhang, and F. Szczap Cirrus heterogeneity effects on cloud optical properties retrieved with an optimal estimation method from MODIS VIS to TIR channels AIP Conference Proceedings 1810 (1): [10.1063/1.4975504 ]
 
 ===
 
@@ -368,7 +368,7 @@ id: pub-44
 year: 2016
 link: "https://doi.org/10.1109/TGRS.2016.2610522"
 ---
-Platnick S. E., K. G. Meyer, M. D. King, G. Wind, N. Amarasinghe, B. Marchant, G. T. Arnold, Z. Zhang, P. A. Hubanks, R. E. Holz, P. Yang, W. L. Ridgway, and J. Riedi The MODIS cloud optical and microphysical products: Collection 6 updates and examples from Terra and Aqua IEEE Trans. Geosci. Remote Sens. 55 (1): 502–525 [10.1109/TGRS.2016.2610522]
+Platnick S., K. G. Meyer, M. D. King, G. Wind, N. Amarasinghe, B. Marchant, G. T. Arnold, Z. Zhang, P. A. Hubanks, R. E. Holz, P. Yang, W. L. Ridgway, and J. Riedi The MODIS cloud optical and microphysical products: Collection 6 updates and examples from Terra and Aqua IEEE Trans. Geosci. Remote Sens. 55 (1): 502–525 [10.1109/TGRS.2016.2610522]
 
 ===
 
@@ -394,7 +394,7 @@ id: pub-47
 year: 2016
 link: "https://doi.org/10.1016/j.rse.2016.04.002"
 ---
-Alexandrov M. D., B. Cairns, B. van Diedenhoven, A. S. Ackerman, A. P. Wasilewski, M. J. McGill, J. E. Yorks, D. L. Hlavka, S. E. Platnick, and G. T. Arnold Polarized view of supercooled liquid water clouds Remote Sensing of Environment 181 96-110 [10.1016/j.rse.2016.04.002]
+Alexandrov M. D., B. Cairns, B. van Diedenhoven, A. S. Ackerman, A. P. Wasilewski, M. J. McGill, J. E. Yorks, D. L. Hlavka, S. Platnick, and G. T. Arnold Polarized view of supercooled liquid water clouds Remote Sensing of Environment 181 96-110 [10.1016/j.rse.2016.04.002]
 
 ===
 
@@ -454,7 +454,7 @@ id: pub-54
 year: 2016
 link: "https://doi.org/10.5194/acp-16-5075-2016"
 ---
-Holz R. E., S. E. Platnick, K. G. Meyer, M. Vaughan, A. Heidinger, P. Yang, G. Wind, S. Dutcher, S. Ackerman, N. Amarasinghe, F. Nagle, and C. Wang Resolving ice cloud optical thickness biases between CALIOP and MODIS using infrared retrievals Atmos. Chem. Phys. 16 (8): 5075-5090 [10.5194/acp-16-5075-2016]
+Holz R. E., S. Platnick, K. G. Meyer, M. Vaughan, A. Heidinger, P. Yang, G. Wind, S. Dutcher, S. Ackerman, N. Amarasinghe, F. Nagle, and C. Wang Resolving ice cloud optical thickness biases between CALIOP and MODIS using infrared retrievals Atmos. Chem. Phys. 16 (8): 5075-5090 [10.5194/acp-16-5075-2016]
 
 ===
 
@@ -462,7 +462,7 @@ Holz R. E., S. E. Platnick, K. G. Meyer, M. Vaughan, A. Heidinger, P. Yang, G. W
 id: pub-55
 link: "https://doi.org/10.1002/2015jd024528"
 ---
-Wang C., S. E. Platnick, Z. Zhang, K. G. Meyer, G. Wind, and P. Yang Retrieval of ice cloud properties using an optimal estimation algorithm and MODIS infrared observations: 2. Retrieval evaluation J. Geophys. Res. Atmos. 121 [10.1002/2015jd024528]
+Wang C., S. Platnick, Z. Zhang, K. G. Meyer, G. Wind, and P. Yang Retrieval of ice cloud properties using an optimal estimation algorithm and MODIS infrared observations: 2. Retrieval evaluation J. Geophys. Res. Atmos. 121 [10.1002/2015jd024528]
 
 ===
 
@@ -471,7 +471,7 @@ id: pub-56
 year: 2016
 link: "https://doi.org/10.5194/amt-9-1743-2016"
 ---
-Meyer K. G., S. E. Platnick, G. T. Arnold, R. E. Holz, P. Veglio, J. E. Yorks, and C. Wang Cirrus cloud optical and microphysical property retrievals from eMAS during SEAC<sup>4</sup>RS using bi-spectral reflectance measurements within the 1.88 µm water vapor absorption band Atmospheric Measurement Techniques 9 (4): 1743-1753 [10.5194/amt-9-1743-2016]
+Meyer K. G., S. Platnick, G. T. Arnold, R. E. Holz, P. Veglio, J. E. Yorks, and C. Wang Cirrus cloud optical and microphysical property retrievals from eMAS during SEAC<sup>4</sup>RS using bi-spectral reflectance measurements within the 1.88 µm water vapor absorption band Atmospheric Measurement Techniques 9 (4): 1743-1753 [10.5194/amt-9-1743-2016]
 
 ===
 
@@ -497,7 +497,7 @@ Zhang Z., K. Meyer, H. Yu, S. Platnick, P. Colarco, Z. Liu, and L. Oreopoulos Sh
 id: pub-59
 link: "https://doi.org/10.1002/2016gl067679"
 ---
-Yuan T. L., L. Oreopoulos, M. Zelinka, H. Yu, J. Norris, M. Chin, S. E. Platnick, and K. G. Meyer Positive low cloud and dust feedbacks amplify tropical North Atlantic multidecadal oscillation Geophysical Research Letters 43 (3): 1349–1356 [10.1002/2016gl067679]
+Yuan T. L., L. Oreopoulos, M. Zelinka, H. Yu, J. Norris, M. Chin, S. Platnick, and K. G. Meyer Positive low cloud and dust feedbacks amplify tropical North Atlantic multidecadal oscillation Geophysical Research Letters 43 (3): 1349–1356 [10.1002/2016gl067679]
 
 ===
 
@@ -505,7 +505,7 @@ Yuan T. L., L. Oreopoulos, M. Zelinka, H. Yu, J. Norris, M. Chin, S. E. Platnick
 id: pub-60
 link: "https://doi.org/10.1364/oe.24.000620"
 ---
-Ding J., P. Yang, R. E. Holz, S. E. Platnick, K. G. Meyer, M. A. Vaughan, Y. Hu, and M. D. King Ice cloud backscatter study and comparison with CALIPSO and MODIS satellite data Optics Express 24 (1): 620 [10.1364/oe.24.000620]
+Ding J., P. Yang, R. E. Holz, S. Platnick, K. G. Meyer, M. A. Vaughan, Y. Hu, and M. D. King Ice cloud backscatter study and comparison with CALIPSO and MODIS satellite data Optics Express 24 (1): 620 [10.1364/oe.24.000620]
 
 ===
 
@@ -521,7 +521,7 @@ Kahn B. H., M. M. Schreier, Q. Yue, E. J. Fetzer, F. W. Irion, S. Platnick, C. W
 id: pub-62
 link: "https://doi.org/10.1002/2015JD023128"
 ---
-Meyer K. G., and S. E. Platnick Simultaneously inferring above-cloud absorbing aerosol optical thickness and underlying liquid phase cloud optical and microphysical properties using MODIS J. Geophys. Res. Atmos 120 (11): 5524–5547 [10.1002/2015JD023128]
+Meyer K. G., and S. Platnick Simultaneously inferring above-cloud absorbing aerosol optical thickness and underlying liquid phase cloud optical and microphysical properties using MODIS J. Geophys. Res. Atmos 120 (11): 5524–5547 [10.1002/2015JD023128]
 
 ===
 
@@ -537,7 +537,7 @@ Heidinger A., Y. Li, B. Baum, R. Holz, S. Platnick, and P. Yang Retrieval of Cir
 id: pub-64
 link: "https://doi.org/10.1002/2015JD023161"
 ---
-Cho H., Z. Zhang, K. G. Meyer, M. Lebsock, S. E. Platnick, A. S. Ackerman, L. Di Girolamo, L. C. Labonnote, C. Cornet, J. Riedi, and R. E. Holz Frequency and causes of failed MODIS cloud property retrievals for liquid phase clouds over global oceans J. Geophys. Res.-Atmos 120 (9): 4132-4154 [10.1002/2015JD023161]
+Cho H., Z. Zhang, K. G. Meyer, M. Lebsock, S. Platnick, A. S. Ackerman, L. Di Girolamo, L. C. Labonnote, C. Cornet, J. Riedi, and R. E. Holz Frequency and causes of failed MODIS cloud property retrievals for liquid phase clouds over global oceans J. Geophys. Res.-Atmos 120 (9): 4132-4154 [10.1002/2015JD023161]
 
 ===
 
@@ -553,7 +553,7 @@ Liu C., P. Yang, S. L. Nasiri, S. Platnick, K. G. Meyer, C. Wang, and S. Ding A 
 id: pub-66
 link: "https://doi.org/10.7289/V5XK8CHN"
 ---
-Lyapustin A. I., X. Xiong, Y. Wang, G. Meister, S. E. Platnick, R. C. Levy, B. A. Franz, A. Wu, and A. A. Angal MODIS Terra-Aqua C6+ Cross-Calibration Improvements GSICS Quarterly 9 (2): [10.7289/V5XK8CHN]
+Lyapustin A. I., X. Xiong, Y. Wang, G. Meister, S. Platnick, R. C. Levy, B. A. Franz, A. Wu, and A. A. Angal MODIS Terra-Aqua C6+ Cross-Calibration Improvements GSICS Quarterly 9 (2): [10.7289/V5XK8CHN]
 
 ===
 
@@ -562,7 +562,7 @@ id: pub-67
 year: 2015
 link: "https://doi.org/10.1016/j.rse.2015.07.029"
 ---
-Alexandrov M. D., B. Cairns, A. P. Wasilewski, A. S. Ackerman, M. J. McGill, J. E. Yorks, J. E. Hlavka, S. E. Platnick, G. T. Arnold, B. van Diedenhoven, J. Chowdhary, M. Ottaviani, and K. D. Knobelspiesse Liquid water cloud properties during the Polarimeter Definition Experiment (PODEX) Remote Sens. Environ. 169 20-36 [doi:10.1016/j.rse.2015.07.029]
+Alexandrov M. D., B. Cairns, A. P. Wasilewski, A. S. Ackerman, M. J. McGill, J. E. Yorks, J. E. Hlavka, S. Platnick, G. T. Arnold, B. van Diedenhoven, J. Chowdhary, M. Ottaviani, and K. D. Knobelspiesse Liquid water cloud properties during the Polarimeter Definition Experiment (PODEX) Remote Sens. Environ. 169 20-36 [doi:10.1016/j.rse.2015.07.029]
 
 ===
 
@@ -579,7 +579,7 @@ id: pub-69
 year: 2014
 link: "https://doi.org/10.5194/amt-7-4353-2014"
 ---
-Lyapustin A. I., Y. Wang, X. Xiong, G. Meister, S. E. Platnick, R. C. Levy, B. A. Franz, S. Korkin, T. Hilker, C. J. Tucker, F. G. Hall, P. J. Sellers, A. Wu, and A. A. Angal Scientific impact of MODIS C5 calibration degradation and C6+ improvements Atmos. Meas. Tech. 7 4353-4365 [10.5194/amt-7-4353-2014]
+Lyapustin A. I., Y. Wang, X. Xiong, G. Meister, S. Platnick, R. C. Levy, B. A. Franz, S. Korkin, T. Hilker, C. J. Tucker, F. G. Hall, P. J. Sellers, A. Wu, and A. A. Angal Scientific impact of MODIS C5 calibration degradation and C6+ improvements Atmos. Meas. Tech. 7 4353-4365 [10.5194/amt-7-4353-2014]
 
 ===
 
@@ -588,7 +588,7 @@ id: pub-70
 year: 2014
 link: "https://doi.org/10.5194/amt-7-2839-2014"
 ---
-Hamann U., A. Walther, B. Baum, R. Bennartz, L. Bugliaro, M. Derrien, P. N. Francis, A. Heidinger, S. Joro, A. Kniffka, H. Le Gléau, M. Lockhoff, H. Lutz, J. F. Meirink, P. Minnis, R. Palikonda, R. Roebeling, A. Thoss, S. E. Platnick, P. Watts, and G. Wind Remote sensing of cloud top pressure/height from SEVIRI: analysis of ten current retrieval algorithms Atmos. Meas. Tech. 7 2839-2867 [10.5194/amt-7-2839-2014]
+Hamann U., A. Walther, B. Baum, R. Bennartz, L. Bugliaro, M. Derrien, P. N. Francis, A. Heidinger, S. Joro, A. Kniffka, H. Le Gléau, M. Lockhoff, H. Lutz, J. F. Meirink, P. Minnis, R. Palikonda, R. Roebeling, A. Thoss, S. Platnick, P. Watts, and G. Wind Remote sensing of cloud top pressure/height from SEVIRI: analysis of ten current retrieval algorithms Atmos. Meas. Tech. 7 2839-2867 [10.5194/amt-7-2839-2014]
 
 ===
 
@@ -630,7 +630,7 @@ Cole B. H., P. Yang, B. A. Baum, J. Riedi, L. C.-Labonnote, F. Thieuleux, and S.
 id: pub-75
 link: "https://doi.org/10.1002/jgrd.50449"
 ---
-Meyer K. G., S. E. Platnick, L. Oreopoulos, and D. Lee Estimating the direct radiative effect of absorbing aerosols overlying marine boundary layer clouds in the southeast Atlantic using MODIS and CALIOP J. Geophys. Res. Atmos. 118 (10): 4801-4815 [10.1002/jgrd.50449]
+Meyer K. G., S. Platnick, L. Oreopoulos, and D. Lee Estimating the direct radiative effect of absorbing aerosols overlying marine boundary layer clouds in the southeast Atlantic using MODIS and CALIOP J. Geophys. Res. Atmos. 118 (10): 4801-4815 [10.1002/jgrd.50449]
 
 ===
 
@@ -639,7 +639,7 @@ id: pub-76
 year: 2013
 link: "https://doi.org/10.5194/gmd-6-2049-2013"
 ---
-Wind G., A. M. Da Silva, P. M. Norris, and S. E. Platnick Multi-sensor cloud retrieval simulator and remote sensing from model parameters – Part 1: Synthetic sensor radiance formulation Geosci. Model Dev. 6 (6): 2049-2062 [10.5194/gmd-6-2049-2013]
+Wind G., A. M. Da Silva, P. M. Norris, and S. Platnick Multi-sensor cloud retrieval simulator and remote sensing from model parameters – Part 1: Synthetic sensor radiance formulation Geosci. Model Dev. 6 (6): 2049-2062 [10.5194/gmd-6-2049-2013]
 
 ===
 
@@ -647,14 +647,14 @@ Wind G., A. M. Da Silva, P. M. Norris, and S. E. Platnick Multi-sensor cloud ret
 id: pub-77
 link: "https://doi.org/10.1175/BAMS-D-12-00117.1"
 ---
-Stubenrauch C. J., W. B. Rossow, S. Kinne, S. Ackerman, G. Cesana, H. Chepfer, L. DiGirolamo, B. Getzewich, A. Guignard, A. Heidinger, B. C. Maddux, W. P. Menzel, P. Minnis, C. Pearl, S. E. Platnick, C. Poulsen, J. Riedi, S. Sun-Mack, A. Walther, D. Winker, S. Zeng, and G. Zhao Assessment of Global Cloud Datasets from Satellites: Project and Database Initiated by the GEWEX Radiation Panel Bull. Amer. Meteor. Soc. 94 (7): 1031-1049 [10.1175/BAMS-D-12-00117.1]
+Stubenrauch C. J., W. B. Rossow, S. Kinne, S. Ackerman, G. Cesana, H. Chepfer, L. DiGirolamo, B. Getzewich, A. Guignard, A. Heidinger, B. C. Maddux, W. P. Menzel, P. Minnis, C. Pearl, S. Platnick, C. Poulsen, J. Riedi, S. Sun-Mack, A. Walther, D. Winker, S. Zeng, and G. Zhao Assessment of Global Cloud Datasets from Satellites: Project and Database Initiated by the GEWEX Radiation Panel Bull. Amer. Meteor. Soc. 94 (7): 1031-1049 [10.1175/BAMS-D-12-00117.1]
 
 ===
 
 ---
 id: pub-78
 ---
-King M. D., S. E. Platnick, W. P. Menzel, S. A. Ackerman, and P. A. Hubanks Spatial and temporal distribution of clouds observed by MODIS onboard the Terra and Aqua satellites IEEE Transactions on Geoscience and Remote Sensing 51 3826-3852
+King M. D., S. Platnick, W. P. Menzel, S. A. Ackerman, and P. A. Hubanks Spatial and temporal distribution of clouds observed by MODIS onboard the Terra and Aqua satellites IEEE Transactions on Geoscience and Remote Sensing 51 3826-3852
 
 ===
 
@@ -670,7 +670,7 @@ Wang C., P. Yang, S. Platnick, A. K. Heidinger, B. A. Baum, T. Greenwald, Zhang,
 id: pub-80
 link: "https://doi.org/10.1029/2011JD016839"
 ---
-S. E. Platnick, Eck T. F., B. N. Holben, J. S. Reid, D. M. Giles, M. A. Rivas, R. P. Singh, S. N. Tripathi, C. J. Bruegge, S. E. Platnick, G. T. Arnold, N. A. Krotkov, S. A. Carn, A. Siniuk, O. Dubovik, A. Arola, J. S. Schafer, P. Artaxo, A. Smirnov, H. Chen, and P. Goloub Fog- and cloud-induced aerosol modification observed by the Aerosol Robotic Network (AERONET) J Geophys Res 117 (D7): D07206 [10.1029/2011JD016839]
+S. Platnick, Eck T. F., B. N. Holben, J. S. Reid, D. M. Giles, M. A. Rivas, R. P. Singh, S. N. Tripathi, C. J. Bruegge, S. Platnick, G. T. Arnold, N. A. Krotkov, S. A. Carn, A. Siniuk, O. Dubovik, A. Arola, J. S. Schafer, P. Artaxo, A. Smirnov, H. Chen, and P. Goloub Fog- and cloud-induced aerosol modification observed by the Aerosol Robotic Network (AERONET) J Geophys Res 117 (D7): D07206 [10.1029/2011JD016839]
 
 ===
 
@@ -711,7 +711,7 @@ id: pub-85
 year: 2011
 link: "https://doi.org/10.5194/acp-11-457-2011"
 ---
-Jiang J. H., H. Su, C. Zhai, S. T. Massie, M. R. Schoeberl, S. E. Platnick, P. R. Colarco, Y. Gu, and K. Liou Influence of convection and aerosol pollution on ice cloud particle effective radius Atmos. Chem. Phys. 11 (2): 457-463 [10.5194/acp-11-457-2011]
+Jiang J. H., H. Su, C. Zhai, S. T. Massie, M. R. Schoeberl, S. Platnick, P. R. Colarco, Y. Gu, and K. Liou Influence of convection and aerosol pollution on ice cloud particle effective radius Atmos. Chem. Phys. 11 (2): 457-463 [10.5194/acp-11-457-2011]
 
 ===
 
@@ -719,7 +719,7 @@ Jiang J. H., H. Su, C. Zhai, S. T. Massie, M. R. Schoeberl, S. E. Platnick, P. R
 id: pub-86
 link: "https://doi.org/10.1029/2010JD014872"
 ---
-Meyer k. g., and S. E. Platnick Utilizing the MODIS 1.38 μ m channel for cirrus cloud optical thickness retrievals: Algorithm and retrieval uncertainties J. Geophys. Res. 115 (D24): D24209 [10.1029/2010JD014872]
+Meyer k. g., and S. Platnick Utilizing the MODIS 1.38 μ m channel for cirrus cloud optical thickness retrievals: Algorithm and retrieval uncertainties J. Geophys. Res. 115 (D24): D24209 [10.1029/2010JD014872]
 
 ===
 
@@ -736,7 +736,7 @@ Riedi J., B. Marchant, S. Platnick, B. A. Baum, F. Thieuleux, C. Oudard, F. Paro
 id: pub-88
 link: "https://doi.org/10.1029/2010jd014004"
 ---
-Hong G., P. Yang, A. K. Heidinger, M. J. Pavolonis, B. A. Baum, and S. E. Platnick Detecting opaque and nonopaque tropical upper tropospheric ice clouds: A trispectral technique based on the MODIS 8–12μm window bands Journal of Geophysical Research 115 (D20): D20214 [10.1029/2010jd014004]
+Hong G., P. Yang, A. K. Heidinger, M. J. Pavolonis, B. A. Baum, and S. Platnick Detecting opaque and nonopaque tropical upper tropospheric ice clouds: A trispectral technique based on the MODIS 8–12μm window bands Journal of Geophysical Research 115 (D20): D20214 [10.1029/2010jd014004]
 
 ===
 
@@ -800,7 +800,7 @@ Schmidt K. S., P. Pilewskie, B. Mayer, M. Wendisch, B. Kindel, S. Platnick, M. D
 id: pub-96
 link: "https://doi.org/10.1175/2010JTECHA1432.1"
 ---
-Maddux B., S. Ackerman, and S. E. Platnick Viewing Geometry Dependencies in MODIS Cloud Products J Atmos Oceanic Tech 27 (9): 1519-1528 [10.1175/2010JTECHA1432.1]
+Maddux B., S. Ackerman, and S. Platnick Viewing Geometry Dependencies in MODIS Cloud Products J Atmos Oceanic Tech 27 (9): 1519-1528 [10.1175/2010JTECHA1432.1]
 
 ===
 
@@ -809,7 +809,7 @@ id: pub-97
 year: 2010
 link: "https://doi.org/10.5194/amt-3-233-2010"
 ---
-Joiner J., A. Vasilkov, P. K. Bhartia, G. Wind, S. E. Platnick, and W. Menzel Detection of multi-layer and vertically-extended clouds using A-train sensors Atmos Meas Tech 3 (1): 233-247 [10.5194/amt-3-233-2010]
+Joiner J., A. Vasilkov, P. K. Bhartia, G. Wind, S. Platnick, and W. Menzel Detection of multi-layer and vertically-extended clouds using A-train sensors Atmos Meas Tech 3 (1): 233-247 [10.5194/amt-3-233-2010]
 
 ===
 
@@ -825,7 +825,7 @@ Wind G., S. Platnick, M. King, P. Hubanks, M. Pavolonis, A. Heidinger, P. Yang, 
 id: pub-99
 link: "https://doi.org/10.1029/2009JD013073"
 ---
-Toon O., D. O. Starr, E. Jensen, P. Newman, S. E. Platnick, M. R. Schoeberl, P. Wennberg, S. Wolsy, M. J. Kurylo, H. Maring, K. Jucks, M. Craig, M. Vasques, L. Pfister, K. Rosenlof, H. B. Selkirk, P. R. Colarco, S. R. Kawa, G. Mace, P. Minnis, and K. E. Pickering Planning, implementation, and first results of the Tropical Composition, Cloud and Climate Coupling Experiment (TC4) J. Geophys. Res. 115 D00J04 [10.1029/2009JD013073]
+Toon O., D. O. Starr, E. Jensen, P. Newman, S. Platnick, M. R. Schoeberl, P. Wennberg, S. Wolsy, M. J. Kurylo, H. Maring, K. Jucks, M. Craig, M. Vasques, L. Pfister, K. Rosenlof, H. B. Selkirk, P. R. Colarco, S. R. Kawa, G. Mace, P. Minnis, and K. E. Pickering Planning, implementation, and first results of the Tropical Composition, Cloud and Climate Coupling Experiment (TC4) J. Geophys. Res. 115 D00J04 [10.1029/2009JD013073]
 
 ===
 
@@ -834,7 +834,7 @@ id: pub-100
 year: 2010
 link: "https://doi.org/10.5194/acp-10-9535-2010"
 ---
-Zinner T., G. Wind, S. E. Platnick, and A. S. Ackerman Testing remote sensing on artificial observations: impact of drizzle and 3-D cloud structure on effective radius retrievals Atmos. Chem. Phys. 10 (19): 9535-9549 [10.5194/acp-10-9535-2010]
+Zinner T., G. Wind, S. Platnick, and A. S. Ackerman Testing remote sensing on artificial observations: impact of drizzle and 3-D cloud structure on effective radius retrievals Atmos. Chem. Phys. 10 (19): 9535-9549 [10.5194/acp-10-9535-2010]
 
 ===
 
@@ -858,7 +858,7 @@ Liang L., L. Di Girolamo, and S. Platnick View-angle consistency in reflectance,
 id: pub-103
 link: "https://doi.org/10.1029/2008JD010589"
 ---
-Wilcox E. M., Harshvardhan, and S. E. Platnick Estimate of the impact of absorbing aerosol over cloud on the MODIS retrievals of cloud optical thickness and effective radius using two independent retrievals of liquid water path J. Geophys. Res. 114 (D5): D05210 [10.1029/2008JD010589]
+Wilcox E. M., Harshvardhan, and S. Platnick Estimate of the impact of absorbing aerosol over cloud on the MODIS retrievals of cloud optical thickness and effective radius using two independent retrievals of liquid water path J. Geophys. Res. 114 (D5): D05210 [10.1029/2008JD010589]
 
 ===
 
@@ -867,7 +867,7 @@ id: pub-104
 year: 2008
 link: "https://doi.org/10.1063/1.3117049"
 ---
-Oreopoulos L., S. E. Platnick, G. Hong, P. Yang, and R. F. Cahalan The Shortwave Radiative Forcing Bias of Homogeneous Liquid and Ice Clouds Observed by MODIS [PowerPoint slides] Retrieved from Current Problems in Atmospheric Radiation (IRS 2008 Proceedings) [10.1063/1.3117049]
+Oreopoulos L., S. Platnick, G. Hong, P. Yang, and R. F. Cahalan The Shortwave Radiative Forcing Bias of Homogeneous Liquid and Ice Clouds Observed by MODIS [PowerPoint slides] Retrieved from Current Problems in Atmospheric Radiation (IRS 2008 Proceedings) [10.1063/1.3117049]
 
 ===
 
@@ -875,7 +875,7 @@ Oreopoulos L., S. E. Platnick, G. Hong, P. Yang, and R. F. Cahalan The Shortwave
 id: pub-105
 link: "https://doi.org/10.1029/2008JD010015"
 ---
-W. Tao, Waliser D. E., J. -. Li, C. P. Woods, R. T. Austin, J. Bacmeister, J. Chern, A. Del Genio, J. H. Jiang, Z. Kuang, H. Meng, P. Minnis, S. E. Platnick, W. B. Rossow, G. L. Stephens, S. Sun-Mack, W. Tao, A. M. Tompkins, D. G. Vane, C. Walker, and D. Wu Cloud ice: A climate model challenge with signs and expectations of progress J. Geophys. Res. 114 D00A21 [10.1029/2008JD010015]
+W. Tao, Waliser D. E., J. -. Li, C. P. Woods, R. T. Austin, J. Bacmeister, J. Chern, A. Del Genio, J. H. Jiang, Z. Kuang, H. Meng, P. Minnis, S. Platnick, W. B. Rossow, G. L. Stephens, S. Sun-Mack, W. Tao, A. M. Tompkins, D. G. Vane, C. Walker, and D. Wu Cloud ice: A climate model challenge with signs and expectations of progress J. Geophys. Res. 114 D00A21 [10.1029/2008JD010015]
 
 ===
 
@@ -928,7 +928,7 @@ id: pub-111
 year: 2009
 link: "https://doi.org/10.5194/acp-9-5519-2009"
 ---
-Jensen E., P. Lawson, B. Baker, B. Pilson, Q. Mo, A. Heymsfield, A. Bansemer, T. Bui, M. McGill, D. Hlavka, G. M. Heymsfield, S. E. Platnick, G. Arnold, and S. Tanelli On the importance of small ice crystals in tropical anvil cirrus Atmos. Chem. Phys. 9 (15): 5519-5537 [10.5194/acp-9-5519-2009]
+Jensen E., P. Lawson, B. Baker, B. Pilson, Q. Mo, A. Heymsfield, A. Bansemer, T. Bui, M. McGill, D. Hlavka, G. M. Heymsfield, S. Platnick, G. Arnold, and S. Tanelli On the importance of small ice crystals in tropical anvil cirrus Atmos. Chem. Phys. 9 (15): 5519-5537 [10.5194/acp-9-5519-2009]
 
 ===
 
@@ -944,7 +944,7 @@ Jiang J., H. Su, S. Massie, P. Colarco, M. Schoeberl, and S. Platnick Aerosol-CO
 id: pub-113
 link: "https://doi.org/10.1029/2008JD011503"
 ---
-Liu H., J. H. Crawford, D. B. Considine, S. E. Platnick, P. M. Norris, B. N. Duncan, R. B. Pierce, G. Chen, and R. M. Yantosca Sensitivity of photolysis frequencies and key tropospheric oxidants in a global model to cloud vertical distributions and optical properties J. Geophys. Res. 114 (D10): D10305 [10.1029/2008JD011503]
+Liu H., J. H. Crawford, D. B. Considine, S. Platnick, P. M. Norris, B. N. Duncan, R. B. Pierce, G. Chen, and R. M. Yantosca Sensitivity of photolysis frequencies and key tropospheric oxidants in a global model to cloud vertical distributions and optical properties J. Geophys. Res. 114 (D10): D10305 [10.1029/2008JD011503]
 
 ===
 
@@ -953,7 +953,7 @@ id: pub-114
 year: 2009
 link: "https://doi.org/10.5194/acp-9-6389-2009"
 ---
-Vasilkov A. P., J. Joiner, L. Oreopoulos, J. F. Gleason, P. Veefkind, E. Bucsela, E. A. Celarier, R. J. Spurr, and S. E. Platnick Impact of tropospheric nitrogen dioxide on the regional radiation budget Atmos Chem Phys 9 6389-6400 [10.5194/acp-9-6389-2009]
+Vasilkov A. P., J. Joiner, L. Oreopoulos, J. F. Gleason, P. Veefkind, E. Bucsela, E. A. Celarier, R. J. Spurr, and S. Platnick Impact of tropospheric nitrogen dioxide on the regional radiation budget Atmos Chem Phys 9 6389-6400 [10.5194/acp-9-6389-2009]
 
 ===
 
@@ -1018,7 +1018,7 @@ id: pub-122
 year: 2007
 link: "https://doi.org/10.1109/TGRS.2007.898276"
 ---
-Yang P., L. Zhang, G. Hong, S. Nasiri, B. Baum, . -. Huang, M. D. King, and S. E. Platnick Differences between collection 4 and 5 MODIS ice cloud optical/microphysical products and their impact on radiative forcing simulations IEEE Trans Geosci Remote Sens 45 (9): 2886-2899 [10.1109/TGRS.2007.898276]
+Yang P., L. Zhang, G. Hong, S. Nasiri, B. Baum, . -. Huang, M. D. King, and S. Platnick Differences between collection 4 and 5 MODIS ice cloud optical/microphysical products and their impact on radiative forcing simulations IEEE Trans Geosci Remote Sens 45 (9): 2886-2899 [10.1109/TGRS.2007.898276]
 
 ===
 
@@ -1043,7 +1043,7 @@ Oreopoulos L., R. Cahalan, and S. Platnick The Plane-Parallel Albedo Bias of Liq
 id: pub-125
 link: "https://doi.org/10.1175/JAM2435.1"
 ---
-M. Chiriaco, Chepfer H., P. Minnis, M. Haeffelin, S. E. Platnick, D. Baumgardner, P. Dubuisson, M. J. Mcgill, V. Noel, J. Pelon, D. Spangenberg, S. Sun-Mack, and G. Wind Comparison of CALIPSO-Like, LaRC, and MODIS Retrievals of Ice-Cloud Properties over SIRTA in France and Florida during CRYSTAL-FACE J Appl Meteor Clim 46 (3): 249-272 [10.1175/JAM2435.1]
+M. Chiriaco, Chepfer H., P. Minnis, M. Haeffelin, S. Platnick, D. Baumgardner, P. Dubuisson, M. J. Mcgill, V. Noel, J. Pelon, D. Spangenberg, S. Sun-Mack, and G. Wind Comparison of CALIPSO-Like, LaRC, and MODIS Retrievals of Ice-Cloud Properties over SIRTA in France and Florida during CRYSTAL-FACE J Appl Meteor Clim 46 (3): 249-272 [10.1175/JAM2435.1]
 
 ===
 
@@ -1052,7 +1052,7 @@ id: pub-126
 year: 2000
 link: "https://doi.org/10.1016/j.rse.2007.03.026"
 ---
-Moody E. G., M. D. King, C. L. Schaaf, D. K. Hall, and S. E. Platnick Northern Hemisphere five-year average (2000–2004) spectral albedos of surfaces in the presence of snow: Statistics computed from Terra MODIS land products Remote Sensing of Environment 111 (2-3): 337-345 [10.1016/j.rse.2007.03.026]
+Moody E. G., M. D. King, C. L. Schaaf, D. K. Hall, and S. Platnick Northern Hemisphere five-year average (2000–2004) spectral albedos of surfaces in the presence of snow: Statistics computed from Terra MODIS land products Remote Sensing of Environment 111 (2-3): 337-345 [10.1016/j.rse.2007.03.026]
 
 ===
 
@@ -1068,7 +1068,7 @@ Chiriaco, M. H. Chepfer, P. Minnis, M. Haeffelin, S. Platnick, D. Baumgardner, P
 id: pub-129
 link: "https://doi.org/10.1029/2005jd006403"
 ---
-Liu H., J. H. Crawford, R. B. Pierce, P. Norris, S. E. Platnick, G. Chen, J. A. Logan, R. M. Yantosca, M. J. Evans, C. Kittaka, Y. Feng, and X. Tie Radiative effect of clouds on tropospheric chemistry in a global three-dimensional chemical transport model Journal of Geophysical Research 111 (D20): D20303 [10.1029/2005jd006403]
+Liu H., J. H. Crawford, R. B. Pierce, P. Norris, S. Platnick, G. Chen, J. A. Logan, R. M. Yantosca, M. J. Evans, C. Kittaka, Y. Feng, and X. Tie Radiative effect of clouds on tropospheric chemistry in a global three-dimensional chemical transport model Journal of Geophysical Research 111 (D20): D20303 [10.1029/2005jd006403]
 
 ===
 
@@ -1085,7 +1085,7 @@ Lee J., P. Yang, A. Dessler, B. Baum, and S. Platnick The influence of thermodyn
 id: pub-131
 link: "https://doi.org/10.1029/2005JD006686"
 ---
-Marshak A., S. E. Platnick, T. Varnai, G. Wen, and R. F. Cahalan Impact of three-dimensional radiative effects on satellite retrievals of cloud droplet sizes J. Geophys. Res. 111 (D9): D09207 [10.1029/2005JD006686]
+Marshak A., S. Platnick, T. Varnai, G. Wen, and R. F. Cahalan Impact of three-dimensional radiative effects on satellite retrievals of cloud droplet sizes J. Geophys. Res. 111 (D9): D09207 [10.1029/2005JD006686]
 
 ===
 
@@ -1093,7 +1093,7 @@ Marshak A., S. E. Platnick, T. Varnai, G. Wen, and R. F. Cahalan Impact of three
 id: pub-132
 link: "https://doi.org/10.1175/JAM2309.1"
 ---
-Baum B., P. Yang, A. Heymsfield, S. E. Platnick, M. D. King, Y. Hu, and S. Bedka Bulk scattering properties for the remote sensing of ice clouds. Part II: Narrowband models J Appl Meteor 44 (12): 1896-1911 [10.1175/JAM2309.1]
+Baum B., P. Yang, A. Heymsfield, S. Platnick, M. D. King, Y. Hu, and S. Bedka Bulk scattering properties for the remote sensing of ice clouds. Part II: Narrowband models J Appl Meteor 44 (12): 1896-1911 [10.1175/JAM2309.1]
 
 ===
 
@@ -1154,7 +1154,7 @@ id: pub-139
 year: 2002
 link: "https://doi.org/10.1109/TGRS.2002.808226"
 ---
-King M. D., W. Menzel, Y. Kaufman, . Tanré, . Gao, S. E. Platnick, S. Ackerman, L. A. Remer, R. Pincus, and P. A. Hubanks Cloud and aerosol properties, precipitable water, and profiles of temperature and water vapor from MODIS IEEE Trans Geosci Remote Sens 41 (2): 442-458 [10.1109/TGRS.2002.808226]
+King M. D., W. Menzel, Y. Kaufman, . Tanré, . Gao, S. Platnick, S. Ackerman, L. A. Remer, R. Pincus, and P. A. Hubanks Cloud and aerosol properties, precipitable water, and profiles of temperature and water vapor from MODIS IEEE Trans Geosci Remote Sens 41 (2): 442-458 [10.1109/TGRS.2002.808226]
 
 ===
 
@@ -1163,7 +1163,7 @@ id: pub-140
 year: 2000
 link: "https://doi.org/10.1029/2003JD003747"
 ---
-Swap R. J., H. J. Annegarn, J. T. Suttles, M. D. King, S. E. Platnick, J. L. Privette, and R. J. Scholes Africa burning: A thematic analysis of the Southern African Regional Science Initiative (SAFARI 2000) J. Geophys. Res. 108 (D13): 8465 [10.1029/2003JD003747]
+Swap R. J., H. J. Annegarn, J. T. Suttles, M. D. King, S. Platnick, J. L. Privette, and R. J. Scholes Africa burning: A thematic analysis of the Southern African Regional Science Initiative (SAFARI 2000) J. Geophys. Res. 108 (D13): 8465 [10.1029/2003JD003747]
 
 ===
 
@@ -1188,7 +1188,7 @@ Gatebe C. K., M. D. King, S. Platnick, G. T. Arnold, E. F. Vermote, and B. Schmi
 id: pub-143
 link: "https://doi.org/10.1364/AO.41.002740"
 ---
-Yang P., B. -. Gao, W. J. Wiscombe, M. I. Mishchenko, S. E. Platnick, J. -. Huang, B. A. Baum, Y. X. Hu, D. M. Winker, S. Tsay, and S. K. Park Inherent and Apparent Scattering Properties of Coated or Uncoated Spheres Embedded in an Absorbing Host Medium Applied Optics 41 (15): 2740-2759 [10.1364/AO.41.002740]
+Yang P., B. -. Gao, W. J. Wiscombe, M. I. Mishchenko, S. Platnick, J. -. Huang, B. A. Baum, Y. X. Hu, D. M. Winker, S. Tsay, and S. K. Park Inherent and Apparent Scattering Properties of Coated or Uncoated Spheres Embedded in an Absorbing Host Medium Applied Optics 41 (15): 2740-2759 [10.1364/AO.41.002740]
 
 ===
 
@@ -1204,7 +1204,7 @@ Swap R., H. Annegarn, J. Suttles, J. Haywood, M. Helmlinger, C. Hely, P. Hobbs, 
 id: pub-145
 link: "https://doi.org/10.1016/S0022-4073(00)00015-7"
 ---
-and Platnick S. E. A superposition technique for deriving photon scattering statistics in plane-parallel cloudy atmospheres J Quant Spectr and Rad Trans 68 (1): 57-73 [10.1016/S0022-4073(00)00015-7]
+Platnick, S. A superposition technique for deriving photon scattering statistics in plane-parallel cloudy atmospheres J Quant Spectr and Rad Trans 68 (1): 57-73 [10.1016/S0022-4073(00)00015-7]
 
 ===
 
@@ -1212,7 +1212,7 @@ and Platnick S. E. A superposition technique for deriving photon scattering stat
 id: pub-146
 link: "https://doi.org/10.1016/S0022-4073(00)00016-9"
 ---
-and Platnick S. E. Approximations for horizontal photon transport in cloud remote sensing problems J Quant Spectr and Rad Trans 68 (1): 75-99 [10.1016/S0022-4073(00)00016-9]
+Platnick, S. Approximations for horizontal photon transport in cloud remote sensing problems J Quant Spectr and Rad Trans 68 (1): 75-99 [10.1016/S0022-4073(00)00016-9]
 
 ===
 
@@ -1220,7 +1220,7 @@ and Platnick S. E. Approximations for horizontal photon transport in cloud remot
 id: pub-147
 link: "https://doi.org/10.1029/2000JD900441"
 ---
-Platnick S. E., J. Li, M. D. King, H. Gerber, and P. Hobbs A solar reflectance method for retrieving the optical thickness and droplet size of liquid water clouds over snow and ice surfaces J Geophys Res 106 (D14): 15185-15199 [10.1029/2000JD900441 ]
+Platnick S., J. Li, M. D. King, H. Gerber, and P. Hobbs A solar reflectance method for retrieving the optical thickness and droplet size of liquid water clouds over snow and ice surfaces J Geophys Res 106 (D14): 15185-15199 [10.1029/2000JD900441 ]
 
 ===
 
@@ -1228,7 +1228,7 @@ Platnick S. E., J. Li, M. D. King, H. Gerber, and P. Hobbs A solar reflectance m
 id: pub-148
 link: "https://doi.org/10.1029/2000JD900333"
 ---
-and Platnick S. Vertical photon transport in cloud remote sensing problems J Geophys Res 105 (D18): 22919-22935 [10.1029/2000JD900333]
+Platnick, S. Vertical photon transport in cloud remote sensing problems J Geophys Res 105 (D18): 22919-22935 [10.1029/2000JD900333]
 
 ===
 
@@ -1246,7 +1246,7 @@ id: pub-150
 year: 2000
 link: "https://doi.org/10.1175/1520-0469(2000)057<2607:TROBCM>2.0.CO;2"
 ---
-Platnick S. E., P. Durkee, K. Nielson, J. Taylor, S. Tsay, M. D. King, R. Ferek, P. Hobbs, and J. Rottman The role of background cloud microphysics in the radiative formation of ship tracks J Atmos Sci 57 2607-2624 [10.1175/1520-0469(2000)057<2607:TROBCM>2.0.CO;2]
+Platnick S., P. Durkee, K. Nielson, J. Taylor, S. Tsay, M. D. King, R. Ferek, P. Hobbs, and J. Rottman The role of background cloud microphysics in the radiative formation of ship tracks J Atmos Sci 57 2607-2624 [10.1175/1520-0469(2000)057<2607:TROBCM>2.0.CO;2]
 
 ===
 
@@ -1255,7 +1255,7 @@ id: pub-151
 year: 2000
 link: "https://doi.org/10.1175/1520-0469(2000)057<2542:CSTC>2.0.CO;2"
 ---
-Durkee P., R. Chartier, A. Brown, E. Trehubenko, S. Rogerson, . Skupniewicz, K. Nielsen, S. E. Platnick, and M. D. King Composite ship track characteristics J Atmos Sci 57 (16): 2542-2553 [10.1175/1520-0469(2000)057<2542:CSTC>2.0.CO;2]
+Durkee P., R. Chartier, A. Brown, E. Trehubenko, S. Rogerson, . Skupniewicz, K. Nielsen, S. Platnick, and M. D. King Composite ship track characteristics J Atmos Sci 57 (16): 2542-2553 [10.1175/1520-0469(2000)057<2542:CSTC>2.0.CO;2]
 
 ===
 
@@ -1264,7 +1264,7 @@ id: pub-152
 year: 2000
 link: "https://doi.org/10.1175/1520-0469(2000)057<2765:TAADOS>2.0.CO;2"
 ---
-Coakley J., P. Durkee, K. Nielsen, J. Taylor, S. E. Platnick, B. Albrecht, D. Babb, F. Chang, W. Tahnk, C. Bretherton, and P. Hobbs The appearance and disappearance of ship tracks on large spatial scales J Atmos Sci 57 2765-2778 [10.1175/1520-0469(2000)057<2765:TAADOS>2.0.CO;2]
+Coakley J., P. Durkee, K. Nielsen, J. Taylor, S. Platnick, B. Albrecht, D. Babb, F. Chang, W. Tahnk, C. Bretherton, and P. Hobbs The appearance and disappearance of ship tracks on large spatial scales J Atmos Sci 57 2765-2778 [10.1175/1520-0469(2000)057<2765:TAADOS>2.0.CO;2]
 
 ===
 
@@ -1273,7 +1273,7 @@ id: pub-153
 year: 1996
 link: "https://doi.org/10.1175/1520-0426(1996)013<0777:ASSFRS>2.0.CO;2"
 ---
-King M. D., W. P. Menzel, P. S. Grant, J. S. Myers, G. T. Arnold, S. E. Platnick, L. E. Gumley, S. Tsay, C. C. Moeller, M. Fitzgerald, K. S. Brown, and F. G. Osterwisch Airborne Scanning Spectrometer for Remote Sensing of Cloud, Aerosol, Water Vapor, and Surface Properties J. Atmos. Oceanic Technol. 13 (4): 777-794 [10.1175/1520-0426(1996)013<0777:ASSFRS>2.0.CO;2]
+King M. D., W. P. Menzel, P. S. Grant, J. S. Myers, G. T. Arnold, S. Platnick, L. E. Gumley, S. Tsay, C. C. Moeller, M. Fitzgerald, K. S. Brown, and F. G. Osterwisch Airborne Scanning Spectrometer for Remote Sensing of Cloud, Aerosol, Water Vapor, and Surface Properties J. Atmos. Oceanic Technol. 13 (4): 777-794 [10.1175/1520-0426(1996)013<0777:ASSFRS>2.0.CO;2]
 
 ===
 
@@ -1289,7 +1289,7 @@ Platnick S., and F. P. Valero A Validation of a Satellite Cloud Retrieval during
 ---
 id: pub-155
 ---
-King M. D., S. Tsay, and S. E. Platnick In Situ Observations of the Indirect Effects of Aerosol on Clouds in Aerosol Forcing of Climate John Wiley and Sons 227-248
+King M. D., S. Tsay, and S. Platnick In Situ Observations of the Indirect Effects of Aerosol on Clouds in Aerosol Forcing of Climate John Wiley and Sons 227-248
 
 ===
 
